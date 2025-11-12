@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROCKET GLOBAL - AI & Technology Ecosystem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'tech-green': '#7CBF42',
+              'accent-green': '#7CBF42',
+              'tech-green-dark': '#546E4E',
+              'brand-dark': '#0A0A0A',
+              'brand-light': '#EAEAEA',
+              'gradient-ai-from': '#546E4E',
+              'gradient-ai-to': '#7CBF42',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              poppins: ['Inter', 'sans-serif'],
+            },
+            animation: {
+              'logo-scroll': 'logo-scroll 30s linear infinite',
+            },
+            keyframes: {
+              'logo-scroll': {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html, body, #root {
+        height: 100%;
+        overflow: hidden;
+      }
+      .app-container {
+        height: 100%;
+        overflow-y: auto;
+        overflow-x: hidden;
+        -webkit-overflow-scrolling: touch;
+      }
+      .app-container::-webkit-scrollbar {
+        display: none;
+      }
+      @media (min-width: 1024px) {
+        .app-container::-webkit-scrollbar {
+          display: block;
+          width: 8px;
+        }
+        .app-container::-webkit-scrollbar-track {
+          background: #0f0f0f;
+        }
+        .app-container::-webkit-scrollbar-thumb {
+          background-color: #7CBF42;
+          border-radius: 4px;
+        }
+         .app-container {
+          scrollbar-width: thin;
+          scrollbar-color: #7CBF42 #0f0f0f;
+        }
+      }
+
+      @layer components{
+        .btn-primary { 
+          @apply inline-flex items-center justify-center rounded-lg px-6 py-3 font-semibold text-white bg-tech-green hover:brightness-110 transition-all duration-300 transform hover:scale-105 shadow-lg shadow-tech-green/20; 
+        }
+        .btn-secondary { 
+          @apply inline-flex items-center justify-center rounded-lg px-6 py-3 font-semibold text-brand-light bg-white/10 hover:bg-white/20 border border-white/20 transition-all duration-300 transform hover:scale-105 shadow-lg; 
+        }
+      }
+      body {
+        background-color: #0A0A0A;
+        color: #EAEAEA;
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.4",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.26.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.546.0",
+    "ogl": "https://aistudiocdn.com/ogl@^1.0.0-beta.18",
+    "three": "https://aistudiocdn.com/three@^0.166.1",
+    "postprocessing": "https://aistudiocdn.com/postprocessing@^6.35.4"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
